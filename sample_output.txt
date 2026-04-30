@@ -1,0 +1,93 @@
+
+  Welcome to the Car Rental Management System!
+
+╔══════════════════════════════════════╗
+║      🚗 CAR RENTAL SYSTEM            ║
+╠══════════════════════════════════════╣
+║  1. View Available Cars               ║
+║  2. Register New Customer             ║
+║  3. Book a Car                        ║
+║  4. Return a Car                      ║
+║  5. View My Bookings                  ║
+║  6. View All Bookings (Admin)         ║
+║  7. Cancel Booking                    ║
+║  0. Exit                              ║
+╚══════════════════════════════════════╝
+  Enter your choice: 1
+
+──────────────────────────────────────────────────────────────────────
+  🚗 AVAILABLE CARS
+──────────────────────────────────────────────────────────────────────
+  ID     | Brand & Model              | Category   | Price/Day      | Status
+──────────────────────────────────────────────────────────────────────
+  C001   | Maruti    Swift            | Hatchback  | ₹1200    /day  | ✅ Available
+  C002   | Hyundai   Creta            | SUV        | ₹2500    /day  | ✅ Available
+  C003   | Honda     City             | Sedan      | ₹2000    /day  | ✅ Available
+  C004   | Toyota    Innova           | SUV        | ₹3000    /day  | ✅ Available
+  C005   | BMW       3 Series         | Luxury     | ₹6000    /day  | ✅ Available
+  C006   | Tata      Nexon            | SUV        | ₹2200    /day  | ✅ Available
+  C007   | Maruti    Baleno           | Hatchback  | ₹1300    /day  | ✅ Available
+  C008   | Mercedes  E-Class          | Luxury     | ₹8000    /day  | ✅ Available
+  C009   | Kia       Seltos           | SUV        | ₹2400    /day  | ✅ Available
+  C010   | Honda     Amaze            | Sedan      | ₹1800    /day  | ✅ Available
+──────────────────────────────────────────────────────────────────────
+
+  Enter your choice: 2
+
+── REGISTER NEW CUSTOMER ──────────────
+  Full Name  : Baji Krishna
+  Phone      : 8328522745
+  Email      : bajikurra281@gmail.com
+  ✅ Registered successfully! Your Customer ID: CUST101
+
+  Enter your choice: 3
+
+──────────────────────────────────────────────────────────────────────
+  🚗 AVAILABLE CARS
+──────────────────────────────────────────────────────────────────────
+  C001   | Maruti    Swift            | Hatchback  | ₹1200    /day  | ✅ Available
+  C002   | Hyundai   Creta            | SUV        | ₹2500    /day  | ✅ Available
+  ...
+──────────────────────────────────────────────────────────────────────
+
+── BOOK A CAR ─────────────────────────
+  Your Customer ID         : CUST101
+  Car ID to book           : C003
+  Pickup Date (dd-MM-yyyy) : 01-06-2025
+  Return Date (dd-MM-yyyy) : 05-06-2025
+
+  ── BOOKING SUMMARY ──────────────────
+  Customer : Baji Krishna (CUST101)
+  Car      : Honda City (C003)
+  Duration : 01-06-2025 → 05-06-2025  (4 days)
+  Total    : ₹8000
+  Confirm booking? (y/n): y
+  ✅ Booking confirmed! Booking ID: BK1001
+
+  Enter your choice: 5
+
+── MY BOOKINGS ────────────────────────
+  Your Customer ID : CUST101
+
+  Booking ID | Cust ID  | Car ID | Pickup      | Return      |   Days | Cost       | Status
+  ------------------------------------------------------------------------------------------
+  BK1001     | CUST101  | C003   | 01-06-2025  | 05-06-2025  |      4 | ₹    8000  | ACTIVE
+
+  Enter your choice: 4
+
+── RETURN A CAR ───────────────────────
+  Enter Booking ID : BK1001
+  ✅ Car returned successfully!
+  Booking ID : BK1001 | Car : C003 | Total Paid : ₹8000
+
+  Enter your choice: 6
+
+── ALL BOOKINGS (ADMIN VIEW) ──────────
+  Booking ID | Cust ID  | Car ID | Pickup      | Return      |   Days | Cost       | Status
+  ------------------------------------------------------------------------------------------
+  BK1001     | CUST101  | C003   | 01-06-2025  | 05-06-2025  |      4 | ₹    8000  | RETURNED
+
+  💰 Total Revenue Collected: ₹8000
+
+  Enter your choice: 0
+  Thank you for using Car Rental System. Goodbye! 👋
